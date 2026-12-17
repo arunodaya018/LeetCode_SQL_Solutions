@@ -1,6 +1,6 @@
 -- LeetCode 183: Customers Who Never Order
 -- Difficulty: Easy
--- Topic: Joins (LEFT JOIN, IS NULL)
+-- Topic: Joins (LEFT JOIN, anti-join with IS NULL)
 -- Database: MySQL
 
 SELECT name AS Customers
